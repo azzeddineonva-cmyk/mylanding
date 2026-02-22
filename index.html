@@ -5,126 +5,8 @@
   <title>WatchStyle - Premium Watches</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family:Arial, Helvetica, sans-serif;
-    }
-
-    body{
-      background:#0f0f0f;
-      color:white;
-    }
-
-    header{
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      padding:20px 10%;
-      background:black;
-    }
-
-    header h1{
-      color:#f5c542;
-      font-size:24px;
-    }
-
-    nav a{
-      color:white;
-      text-decoration:none;
-      margin-left:20px;
-      transition:0.3s;
-    }
-
-    nav a:hover{
-      color:#f5c542;
-    }
-
-    .hero{
-      height:90vh;
-      display:flex;
-      flex-direction:column;
-      justify-content:center;
-      align-items:center;
-      text-align:center;
-      background:linear-gradient(to right, #000000, #1a1a1a);
-      padding:20px;
-    }
-
-    .hero h2{
-      font-size:50px;
-      margin-bottom:20px;
-      color:#f5c542;
-    }
-
-    .hero p{
-      max-width:600px;
-      margin-bottom:30px;
-      line-height:1.6;
-    }
-
-    .btn{
-      padding:15px 30px;
-      background:#f5c542;
-      color:black;
-      text-decoration:none;
-      font-weight:bold;
-      border-radius:5px;
-      transition:0.3s;
-    }
-
-    .btn:hover{
-      background:white;
-    }
-
-    .products{
-      padding:80px 10%;
-      text-align:center;
-    }
-
-    .products h3{
-      font-size:35px;
-      margin-bottom:50px;
-      color:#f5c542;
-    }
-
-    .cards{
-      display:flex;
-      justify-content:center;
-      gap:30px;
-      flex-wrap:wrap;
-    }
-
-    .card{
-      background:#1c1c1c;
-      padding:20px;
-      border-radius:10px;
-      width:250px;
-      transition:0.3s;
-    }
-
-    .card:hover{
-      transform:scale(1.05);
-    }
-
-    .card img{
-      width:100%;
-      border-radius:10px;
-      margin-bottom:15px;
-    }
-
-    footer{
-      text-align:center;
-      padding:20px;
-      background:black;
-      margin-top:50px;
-      font-size:14px;
-      color:#aaa;
-    }
-
-  </style>
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -140,8 +22,8 @@
 
 <section class="hero">
   <h2>Luxury Watches</h2>
-  <p>Discover premium timepieces designed for elegance and performance. Upgrade your style with our exclusive collection.</p>
-  <a href="#" class="btn">Shop Now</a>
+  <p>Discover premium timepieces designed for elegance and performance.</p>
+  <button onclick="showMessage()" class="btn">Shop Now</button>
 </section>
 
 <section class="products">
@@ -150,19 +32,19 @@
   <div class="cards">
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d" alt="Watch 1">
+      <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d">
       <h4>Classic Gold</h4>
       <p>$299</p>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Watch 2">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
       <h4>Modern Black</h4>
       <p>$349</p>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade" alt="Watch 3">
+      <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade">
       <h4>Silver Pro</h4>
       <p>$399</p>
     </div>
@@ -173,6 +55,9 @@
 <footer>
   © 2026 WatchStyle. All rights reserved.
 </footer>
+
+<!-- JS -->
+<script src="script.js"></script>
 
 </body>
 </html>
